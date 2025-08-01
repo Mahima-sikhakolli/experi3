@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My E-Commerce Store</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <div class="logo">Store</div>
+        <div class="cart">
+            <span id="cart-count">0</span> items - $<span id="cart-total">0</span>
+            <button id="cart-button">View Cart</button>
+        </div>
+    </header>
+
+    <section class="products">
+        <div class="product" data-id="1">
+            <img src="buds.jpg" alt="Product 1">
+            <h3>BUDS</h3>
+            <p>$10</p>
+            <button class="add-to-cart">Add to Cart</button>
+        </div>
+		
+		<div class="product" data-id="1">
+            <img src="headphones.jpg" alt="Product 1">
+            <h3>HEADPHONES</h3>
+            <p>$25</p>
+            <button class="add-to-cart">Add to Cart</button>
+        </div>
+
+        <div class="product" data-id="2">
+            <img src="watch.jpg" alt="Product 2">
+            <h3>WATCH</h3>
+            <p>$35</p>
+            <button class="add-to-cart">Add to Cart</button>
+        </div>
+
+        <div class="product" data-id="3">
+            <img src="phone.jpg" alt="Product 3">
+            <h3>PHONE</h3>
+            <p>$80</p>
+            <button class="add-to-cart">Add to Cart</button>
+        </div>
+		
+		<div class="product" data-id="1">
+            <img src="laptop.jpg" alt="Product 1">
+            <h3>LAPTOP</h3>
+            <p>$100</p>
+            <button class="add-to-cart">Add to Cart</button>
+        </div>
+		
+		<div class="product" data-id="1">
+            <img src="tablet.jpg" alt="Product 1">
+            <h3>TABLET</h3>
+            <p>$100</p>
+            <button class="add-to-cart">Add to Cart</button>
+        </div>
+		
+		<div class="product" data-id="5">
+            <img src="camera.jpg" alt="Camera" />
+            <h3>CAMERA</h3>
+            <p>$120</p>
+            <button class="add-to-cart">Add to Cart</button>
+        </div>
+		
+		<div class="product" data-id="5">
+            <img src="washingmachine.jpg" alt="Camera" />
+            <h3>WASHING MACHINE</h3>
+            <p>$69</p>
+            <button class="add-to-cart">Add to Cart</button>
+        </div>
+		
+		<div class="product" data-id="5">
+            <img src="ac.jpg" alt="Camera" />
+            <h3>AC</h3>
+            <p>$150</p>
+            <button class="add-to-cart">Add to Cart</button>
+        </div>
+		
+		<div class="product" data-id="5">
+            <img src="tv.jpg" alt="Camera" />
+            <h3>TV</h3>
+            <p>$128</p>
+            <button class="add-to-cart">Add to Cart</button>
+        </div>
+    </section>
+
+    <section id="cart-modal" class="cart-modal">
+        <div class="cart-modal-content">
+            <h2>Your Cart</h2>
+            <ul id="cart-items-list"></ul>
+            <p>Total: $<span id="final-total">0</span></p>
+            <button id="checkout-button">Checkout</button>
+            <button id="close-cart">Close</button>
+        </div>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>
